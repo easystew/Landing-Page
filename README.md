@@ -1,0 +1,1 @@
+With this project, a landing page is being created. It was created by referencing an image of another landing page that provided the fonts and colors. 
