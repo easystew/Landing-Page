@@ -1,51 +1,45 @@
-body {
-    margin: 0;
-}
-
-/* Header NAV Content */
-.header-container {
-    background-color: #1f2937;
-}
-
-.nav {
-    display: flex;
-    justify-content: space-between;
-    margin: 0 125px 60px;
-}
-
-.header-links {
-    list-style: none;
-    display: flex;
-    justify-content: space-between;
+* {
     margin: 0;
     padding: 0;
-    gap: 10px;
 }
 
-.logo {
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+.first-section {
+    background-color: #1F2937;
+}
+
+.navbar {
+    display: flex;
+}
+
+#logo {
     font-size: 24px;
-    color: #f9faf8
+    color: #F9FAF8
 }
 
-.link {
-    text-decoration: none;
+
+.header-links {
     font-size: 18px;
-    color: #e5e7eb;
+    color: #E5E7EB;
+    margin: 10px;
 }
 
-/* Header Content */
-
-.header-content {
+ul {
+    list-style: none;
     display: flex;
-    margin: 0 125px 60px;
-    justify-content: space-between;
 }
 
-.left-side {
+.nav-left,
+.nav-right {
     display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
+    width: 50%;
+    justify-content: center;
+    align-items: center;
 }
+
 
 .content-label {
     font-size: 48px;
@@ -55,12 +49,70 @@ body {
 
 .content-text {
     font-size: 18px;
-    color: #e5e7eb;
+    color: #E5E7EB;
 }
 
-.right-side>img {
-    margin: 0;
-    width: 500px;
-    height: 300px;
-    box-sizing: border-box;
+.content-btn {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border-radius: 8px;
+    padding: 6px 32px;
+}
+
+.content {
+    display: flex;
+    margin: 50px;
+    justify-content: center;
+}
+
+.content-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 50%;
+}
+
+.content-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    width: 50%;
+    margin-left: 17%;
+    margin-bottom: 6%;
+    gap: 8px
+}
+
+.content-right img {
+    margin: 50px;
+    margin-left: 50px;
+}
+
+
+.section-two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.section-top {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.section-two-header {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.section-two-img {
+    width: 150px;
+}
+
+.items {
+    display: flex;
 }
